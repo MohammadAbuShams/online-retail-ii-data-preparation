@@ -328,43 +328,6 @@ Sparse matrix representation was selected to reduce memory consumption while pre
 
 ---
 
-## 📂 Repository Structure
-
-```text
-online-retail-ii-data-preparation/
-│
-├── README.md
-└── ASDS7391_Assignment_1(3).ipynb
-```
-
-The Jupyter Notebook contains all Python code, visualizations, outputs, explanations, interpretations, and methodological justifications.
-
----
-
-## 🚀 How to Run
-
-### 1. Download the Dataset
-
-Download the Online Retail II dataset from:
-
-https://archive.ics.uci.edu/dataset/502/online+retail+ii
-
-### 2. Install Required Libraries
-
-```bash
-pip install pandas numpy matplotlib seaborn scipy openpyxl notebook
-```
-
-### 3. Run the Notebook
-
-Place `online_retail_II.xlsx` in the same directory as the notebook, or upload it to Google Colab.
-
-Open the notebook and execute all cells in order.
-
-Keep the random seed unchanged to reproduce the sampled dataset.
-
----
-
 ## ⚠️ Limitations
 
 - Random sampling was performed at the record level. Therefore, some invoices may not contain all their original products.
@@ -408,4 +371,4 @@ https://doi.org/10.24432/C5CG6D
 
 ---
 
-*Developed as an academic project for the ASDS7391 Data Mining course at Birzeit University.*
+*Developed as part of the ASDS7391 Data Mining course within the Master's Program in Applied Statistics and Data Science at Birzeit University.*
